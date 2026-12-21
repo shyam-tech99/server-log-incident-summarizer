@@ -95,7 +95,7 @@ GROQ_API_KEY = "your_real_groq_api_key_here"
 ```
 
 5. Save/reboot the app and test with `data/server_logs.csv`.
-6. Paste the deployed URL here: **Live app link:** _Add your Streamlit Community Cloud URL after deployment._
+6. Paste the deployed URL here: **Live app link:** https://suhrq6kpubkhbkuwzcfdaf.streamlit.app/
 
 Deployment and the live URL require your own GitHub and Streamlit accounts and your Groq API key; they cannot be completed from this project package.
 
