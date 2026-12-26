@@ -1,0 +1,376 @@
+timestamp,service,level,status_code,response_ms,message
+2026-12-18T09:00:00+00:00,payments,INFO,200,180,Request completed successfully
+2026-12-18T09:00:30+00:00,auth,INFO,200,73,Request completed successfully
+2026-12-18T09:01:00+00:00,catalog,INFO,200,79,Request completed successfully
+2026-12-18T09:01:30+00:00,payments,INFO,200,104,Request completed successfully
+2026-12-18T09:02:00+00:00,auth,INFO,200,231,Request completed successfully
+2026-12-18T09:15:00+00:00,auth,INFO,200,260,Request completed successfully
+2026-12-18T09:15:30+00:00,catalog,INFO,200,110,Request completed successfully
+2026-12-18T09:16:00+00:00,payments,INFO,200,246,Request completed successfully
+2026-12-18T09:16:30+00:00,auth,INFO,200,189,Request completed successfully
+2026-12-18T09:17:00+00:00,catalog,INFO,200,64,Request completed successfully
+2026-12-18T09:30:00+00:00,catalog,ERROR,503,1514,Payment gateway returned status 502
+2026-12-18T09:30:30+00:00,payments,ERROR,503,1516,Database connection timeout after 3000 ms
+2026-12-18T09:31:00+00:00,auth,INFO,200,45,Request completed successfully
+2026-12-18T09:31:30+00:00,catalog,ERROR,502,836,Authentication service unavailable
+2026-12-18T09:32:00+00:00,payments,INFO,200,58,Request completed successfully
+2026-12-18T09:45:00+00:00,payments,ERROR,500,1680,Database connection timeout after 3000 ms
+2026-12-18T09:45:30+00:00,auth,INFO,200,212,Request completed successfully
+2026-12-18T09:46:00+00:00,catalog,INFO,200,179,Request completed successfully
+2026-12-18T09:46:30+00:00,payments,INFO,200,152,Request completed successfully
+2026-12-18T09:47:00+00:00,auth,INFO,200,166,Request completed successfully
+2026-12-18T10:00:00+00:00,auth,INFO,200,198,Request completed successfully
+2026-12-18T10:00:30+00:00,catalog,INFO,200,107,Request completed successfully
+2026-12-18T10:01:00+00:00,payments,INFO,200,237,Request completed successfully
+2026-12-18T10:01:30+00:00,auth,INFO,200,168,Request completed successfully
+2026-12-18T10:02:00+00:00,catalog,INFO,200,51,Request completed successfully
+2026-12-18T10:15:00+00:00,catalog,INFO,200,252,Request completed successfully
+2026-12-18T10:15:30+00:00,payments,INFO,200,126,Request completed successfully
+2026-12-18T10:16:00+00:00,auth,ERROR,502,905,Payment gateway returned status 502
+2026-12-18T10:16:30+00:00,catalog,INFO,200,139,Request completed successfully
+2026-12-18T10:17:00+00:00,payments,INFO,200,106,Request completed successfully
+2026-12-18T10:30:00+00:00,payments,INFO,200,224,Request completed successfully
+2026-12-18T10:30:30+00:00,auth,INFO,200,241,Request completed successfully
+2026-12-18T10:31:00+00:00,catalog,ERROR,503,662,Database connection timeout after 3000 ms
+2026-12-18T10:31:30+00:00,payments,INFO,200,69,Request completed successfully
+2026-12-18T10:32:00+00:00,auth,ERROR,503,1494,Authentication service unavailable
+2026-12-18T10:45:00+00:00,auth,ERROR,502,1531,Database connection timeout after 3000 ms
+2026-12-18T10:45:30+00:00,catalog,INFO,200,252,Request completed successfully
+2026-12-18T10:46:00+00:00,payments,INFO,200,114,Request completed successfully
+2026-12-18T10:46:30+00:00,auth,INFO,200,229,Request completed successfully
+2026-12-18T10:47:00+00:00,catalog,INFO,200,53,Request completed successfully
+2026-12-18T11:00:00+00:00,catalog,INFO,200,251,Request completed successfully
+2026-12-18T11:00:30+00:00,payments,INFO,200,198,Request completed successfully
+2026-12-18T11:01:00+00:00,auth,INFO,200,169,Request completed successfully
+2026-12-18T11:01:30+00:00,catalog,INFO,200,195,Request completed successfully
+2026-12-18T11:02:00+00:00,payments,INFO,200,167,Request completed successfully
+2026-12-18T11:15:00+00:00,payments,INFO,200,65,Request completed successfully
+2026-12-18T11:15:30+00:00,auth,ERROR,503,1219,Authentication service unavailable
+2026-12-18T11:16:00+00:00,catalog,INFO,200,157,Request completed successfully
+2026-12-18T11:16:30+00:00,payments,INFO,200,244,Request completed successfully
+2026-12-18T11:17:00+00:00,auth,INFO,200,155,Request completed successfully
+2026-12-18T11:30:00+00:00,auth,INFO,200,206,Request completed successfully
+2026-12-18T11:30:30+00:00,catalog,INFO,200,99,Request completed successfully
+2026-12-18T11:31:00+00:00,payments,INFO,200,247,Request completed successfully
+2026-12-18T11:31:30+00:00,auth,INFO,200,212,Request completed successfully
+2026-12-18T11:32:00+00:00,catalog,INFO,200,81,Request completed successfully
+2026-12-18T11:45:00+00:00,catalog,INFO,200,67,Request completed successfully
+2026-12-18T11:45:30+00:00,payments,INFO,200,250,Request completed successfully
+2026-12-18T11:46:00+00:00,auth,INFO,200,70,Request completed successfully
+2026-12-18T11:46:30+00:00,catalog,INFO,200,55,Request completed successfully
+2026-12-18T11:47:00+00:00,payments,INFO,200,158,Request completed successfully
+2026-12-18T12:00:00+00:00,payments,INFO,200,46,Request completed successfully
+2026-12-18T12:00:30+00:00,auth,INFO,200,247,Request completed successfully
+2026-12-18T12:01:00+00:00,catalog,INFO,200,66,Request completed successfully
+2026-12-18T12:01:30+00:00,payments,INFO,200,244,Request completed successfully
+2026-12-18T12:02:00+00:00,auth,ERROR,503,1568,Database connection timeout after 3000 ms
+2026-12-18T12:15:00+00:00,auth,INFO,200,240,Request completed successfully
+2026-12-18T12:15:30+00:00,catalog,INFO,200,179,Request completed successfully
+2026-12-18T12:16:00+00:00,payments,INFO,200,235,Request completed successfully
+2026-12-18T12:16:30+00:00,auth,INFO,200,77,Request completed successfully
+2026-12-18T12:17:00+00:00,catalog,INFO,200,93,Request completed successfully
+2026-12-18T12:30:00+00:00,catalog,INFO,200,98,Request completed successfully
+2026-12-18T12:30:30+00:00,payments,INFO,200,238,Request completed successfully
+2026-12-18T12:31:00+00:00,auth,INFO,200,141,Request completed successfully
+2026-12-18T12:31:30+00:00,catalog,INFO,200,88,Request completed successfully
+2026-12-18T12:32:00+00:00,payments,ERROR,503,1594,Database connection timeout after 3000 ms
+2026-12-18T12:45:00+00:00,payments,INFO,200,191,Request completed successfully
+2026-12-18T12:45:30+00:00,auth,INFO,200,192,Request completed successfully
+2026-12-18T12:46:00+00:00,catalog,INFO,200,228,Request completed successfully
+2026-12-18T12:46:30+00:00,payments,INFO,200,186,Request completed successfully
+2026-12-18T12:47:00+00:00,auth,INFO,200,228,Request completed successfully
+2026-12-18T13:00:00+00:00,auth,INFO,200,134,Request completed successfully
+2026-12-18T13:00:30+00:00,catalog,INFO,200,51,Request completed successfully
+2026-12-18T13:01:00+00:00,payments,INFO,200,53,Request completed successfully
+2026-12-18T13:01:30+00:00,auth,INFO,200,113,Request completed successfully
+2026-12-18T13:02:00+00:00,catalog,INFO,200,139,Request completed successfully
+2026-12-18T13:15:00+00:00,catalog,INFO,200,227,Request completed successfully
+2026-12-18T13:15:30+00:00,payments,ERROR,500,1273,Payment gateway returned status 502
+2026-12-18T13:16:00+00:00,auth,INFO,200,45,Request completed successfully
+2026-12-18T13:16:30+00:00,catalog,INFO,200,42,Request completed successfully
+2026-12-18T13:17:00+00:00,payments,INFO,200,260,Request completed successfully
+2026-12-18T13:30:00+00:00,payments,INFO,200,159,Request completed successfully
+2026-12-18T13:30:30+00:00,auth,INFO,200,118,Request completed successfully
+2026-12-18T13:31:00+00:00,catalog,INFO,200,157,Request completed successfully
+2026-12-18T13:31:30+00:00,payments,INFO,200,47,Request completed successfully
+2026-12-18T13:32:00+00:00,auth,INFO,200,62,Request completed successfully
+2026-12-18T13:45:00+00:00,auth,INFO,200,171,Request completed successfully
+2026-12-18T13:45:30+00:00,catalog,INFO,200,234,Request completed successfully
+2026-12-18T13:46:00+00:00,payments,INFO,200,50,Request completed successfully
+2026-12-18T13:46:30+00:00,auth,INFO,200,125,Request completed successfully
+2026-12-18T13:47:00+00:00,catalog,INFO,200,221,Request completed successfully
+2026-12-18T14:00:00+00:00,catalog,INFO,200,129,Request completed successfully
+2026-12-18T14:00:30+00:00,payments,ERROR,500,1566,Authentication service unavailable
+2026-12-18T14:01:00+00:00,auth,ERROR,503,910,Payment gateway returned status 502
+2026-12-18T14:01:30+00:00,catalog,ERROR,502,1114,Authentication service unavailable
+2026-12-18T14:02:00+00:00,payments,INFO,200,59,Request completed successfully
+2026-12-18T14:15:00+00:00,payments,INFO,200,185,Request completed successfully
+2026-12-18T14:15:30+00:00,auth,INFO,200,78,Request completed successfully
+2026-12-18T14:16:00+00:00,catalog,INFO,200,165,Request completed successfully
+2026-12-18T14:16:30+00:00,payments,INFO,200,89,Request completed successfully
+2026-12-18T14:17:00+00:00,auth,ERROR,502,863,Authentication service unavailable
+2026-12-18T14:30:00+00:00,auth,INFO,200,166,Request completed successfully
+2026-12-18T14:30:30+00:00,catalog,INFO,200,133,Request completed successfully
+2026-12-18T14:31:00+00:00,payments,INFO,200,168,Request completed successfully
+2026-12-18T14:31:30+00:00,auth,INFO,200,149,Request completed successfully
+2026-12-18T14:32:00+00:00,catalog,INFO,200,51,Request completed successfully
+2026-12-18T14:45:00+00:00,catalog,INFO,200,108,Request completed successfully
+2026-12-18T14:45:30+00:00,payments,INFO,200,40,Request completed successfully
+2026-12-18T14:46:00+00:00,auth,INFO,200,50,Request completed successfully
+2026-12-18T14:46:30+00:00,catalog,INFO,200,115,Request completed successfully
+2026-12-18T14:47:00+00:00,payments,INFO,200,218,Request completed successfully
+2026-12-18T15:00:00+00:00,payments,INFO,200,112,Request completed successfully
+2026-12-18T15:00:30+00:00,auth,INFO,200,121,Request completed successfully
+2026-12-18T15:01:00+00:00,catalog,INFO,200,166,Request completed successfully
+2026-12-18T15:01:30+00:00,payments,INFO,200,145,Request completed successfully
+2026-12-18T15:02:00+00:00,auth,INFO,200,124,Request completed successfully
+2026-12-18T15:15:00+00:00,auth,INFO,200,167,Request completed successfully
+2026-12-18T15:15:30+00:00,catalog,INFO,200,134,Request completed successfully
+2026-12-18T15:16:00+00:00,payments,INFO,200,184,Request completed successfully
+2026-12-18T15:16:30+00:00,auth,INFO,200,85,Request completed successfully
+2026-12-18T15:17:00+00:00,catalog,INFO,200,75,Request completed successfully
+2026-12-18T15:30:00+00:00,catalog,INFO,200,94,Request completed successfully
+2026-12-18T15:30:30+00:00,payments,INFO,200,198,Request completed successfully
+2026-12-18T15:31:00+00:00,auth,INFO,200,61,Request completed successfully
+2026-12-18T15:31:30+00:00,catalog,INFO,200,85,Request completed successfully
+2026-12-18T15:32:00+00:00,payments,INFO,200,111,Request completed successfully
+2026-12-18T15:45:00+00:00,payments,INFO,200,257,Request completed successfully
+2026-12-18T15:45:30+00:00,auth,INFO,200,91,Request completed successfully
+2026-12-18T15:46:00+00:00,catalog,INFO,200,42,Request completed successfully
+2026-12-18T15:46:30+00:00,payments,INFO,200,158,Request completed successfully
+2026-12-18T15:47:00+00:00,auth,INFO,200,146,Request completed successfully
+2026-12-18T16:00:00+00:00,auth,INFO,200,196,Request completed successfully
+2026-12-18T16:00:30+00:00,catalog,INFO,200,145,Request completed successfully
+2026-12-18T16:01:00+00:00,payments,INFO,200,227,Request completed successfully
+2026-12-18T16:01:30+00:00,auth,INFO,200,113,Request completed successfully
+2026-12-18T16:02:00+00:00,catalog,INFO,200,74,Request completed successfully
+2026-12-18T16:15:00+00:00,catalog,INFO,200,100,Request completed successfully
+2026-12-18T16:15:30+00:00,payments,INFO,200,197,Request completed successfully
+2026-12-18T16:16:00+00:00,auth,INFO,200,184,Request completed successfully
+2026-12-18T16:16:30+00:00,catalog,INFO,200,220,Request completed successfully
+2026-12-18T16:17:00+00:00,payments,INFO,200,56,Request completed successfully
+2026-12-18T16:30:00+00:00,payments,INFO,200,168,Request completed successfully
+2026-12-18T16:30:30+00:00,auth,INFO,200,222,Request completed successfully
+2026-12-18T16:31:00+00:00,catalog,INFO,200,45,Request completed successfully
+2026-12-18T16:31:30+00:00,payments,INFO,200,59,Request completed successfully
+2026-12-18T16:32:00+00:00,auth,INFO,200,103,Request completed successfully
+2026-12-18T16:45:00+00:00,auth,INFO,200,235,Request completed successfully
+2026-12-18T16:45:30+00:00,catalog,INFO,200,104,Request completed successfully
+2026-12-18T16:46:00+00:00,payments,INFO,200,73,Request completed successfully
+2026-12-18T16:46:30+00:00,auth,INFO,200,41,Request completed successfully
+2026-12-18T16:47:00+00:00,catalog,INFO,200,105,Request completed successfully
+2026-12-18T17:00:00+00:00,catalog,INFO,200,54,Request completed successfully
+2026-12-18T17:00:30+00:00,payments,INFO,200,176,Request completed successfully
+2026-12-18T17:01:00+00:00,auth,INFO,200,142,Request completed successfully
+2026-12-18T17:01:30+00:00,catalog,INFO,200,134,Request completed successfully
+2026-12-18T17:02:00+00:00,payments,INFO,200,47,Request completed successfully
+2026-12-18T17:15:00+00:00,payments,INFO,200,145,Request completed successfully
+2026-12-18T17:15:30+00:00,auth,INFO,200,105,Request completed successfully
+2026-12-18T17:16:00+00:00,catalog,INFO,200,134,Request completed successfully
+2026-12-18T17:16:30+00:00,payments,ERROR,503,1639,Payment gateway returned status 502
+2026-12-18T17:17:00+00:00,auth,INFO,200,128,Request completed successfully
+2026-12-18T17:30:00+00:00,auth,INFO,200,241,Request completed successfully
+2026-12-18T17:30:30+00:00,catalog,INFO,200,62,Request completed successfully
+2026-12-18T17:31:00+00:00,payments,INFO,200,238,Request completed successfully
+2026-12-18T17:31:30+00:00,auth,INFO,200,181,Request completed successfully
+2026-12-18T17:32:00+00:00,catalog,INFO,200,229,Request completed successfully
+2026-12-18T17:45:00+00:00,catalog,INFO,200,250,Request completed successfully
+2026-12-18T17:45:30+00:00,payments,INFO,200,45,Request completed successfully
+2026-12-18T17:46:00+00:00,auth,INFO,200,190,Request completed successfully
+2026-12-18T17:46:30+00:00,catalog,INFO,200,91,Request completed successfully
+2026-12-18T17:47:00+00:00,payments,INFO,200,247,Request completed successfully
+2026-12-18T18:00:00+00:00,payments,INFO,200,247,Request completed successfully
+2026-12-18T18:00:30+00:00,auth,INFO,200,219,Request completed successfully
+2026-12-18T18:01:00+00:00,catalog,INFO,200,214,Request completed successfully
+2026-12-18T18:01:30+00:00,payments,INFO,200,110,Request completed successfully
+2026-12-18T18:02:00+00:00,auth,INFO,200,67,Request completed successfully
+2026-12-18T18:15:00+00:00,auth,INFO,200,246,Request completed successfully
+2026-12-18T18:15:30+00:00,catalog,INFO,200,175,Request completed successfully
+2026-12-18T18:16:00+00:00,payments,INFO,200,104,Request completed successfully
+2026-12-18T18:16:30+00:00,auth,INFO,200,254,Request completed successfully
+2026-12-18T18:17:00+00:00,catalog,INFO,200,137,Request completed successfully
+2026-12-18T18:30:00+00:00,catalog,INFO,200,237,Request completed successfully
+2026-12-18T18:30:30+00:00,payments,ERROR,500,1172,Database connection timeout after 3000 ms
+2026-12-18T18:31:00+00:00,auth,INFO,200,122,Request completed successfully
+2026-12-18T18:31:30+00:00,catalog,INFO,200,171,Request completed successfully
+2026-12-18T18:32:00+00:00,payments,INFO,200,86,Request completed successfully
+2026-12-18T18:45:00+00:00,payments,INFO,200,80,Request completed successfully
+2026-12-18T18:45:30+00:00,auth,INFO,200,219,Request completed successfully
+2026-12-18T18:46:00+00:00,catalog,INFO,200,260,Request completed successfully
+2026-12-18T18:46:30+00:00,payments,INFO,200,182,Request completed successfully
+2026-12-18T18:47:00+00:00,auth,INFO,200,253,Request completed successfully
+2026-12-18T19:00:00+00:00,auth,INFO,200,249,Request completed successfully
+2026-12-18T19:00:30+00:00,catalog,INFO,200,168,Request completed successfully
+2026-12-18T19:01:00+00:00,payments,INFO,200,225,Request completed successfully
+2026-12-18T19:01:30+00:00,auth,INFO,200,139,Request completed successfully
+2026-12-18T19:02:00+00:00,catalog,INFO,200,142,Request completed successfully
+2026-12-18T19:15:00+00:00,catalog,INFO,200,71,Request completed successfully
+2026-12-18T19:15:30+00:00,payments,INFO,200,137,Request completed successfully
+2026-12-18T19:16:00+00:00,auth,INFO,200,127,Request completed successfully
+2026-12-18T19:16:30+00:00,catalog,INFO,200,188,Request completed successfully
+2026-12-18T19:17:00+00:00,payments,INFO,200,118,Request completed successfully
+2026-12-18T19:30:00+00:00,payments,INFO,200,51,Request completed successfully
+2026-12-18T19:30:30+00:00,auth,INFO,200,42,Request completed successfully
+2026-12-18T19:31:00+00:00,catalog,INFO,200,254,Request completed successfully
+2026-12-18T19:31:30+00:00,payments,INFO,200,168,Request completed successfully
+2026-12-18T19:32:00+00:00,auth,INFO,200,81,Request completed successfully
+2026-12-18T19:45:00+00:00,auth,INFO,200,159,Request completed successfully
+2026-12-18T19:45:30+00:00,catalog,INFO,200,156,Request completed successfully
+2026-12-18T19:46:00+00:00,payments,INFO,200,45,Request completed successfully
+2026-12-18T19:46:30+00:00,auth,INFO,200,219,Request completed successfully
+2026-12-18T19:47:00+00:00,catalog,INFO,200,205,Request completed successfully
+2026-12-18T20:00:00+00:00,catalog,INFO,200,52,Request completed successfully
+2026-12-18T20:00:30+00:00,payments,INFO,200,241,Request completed successfully
+2026-12-18T20:01:00+00:00,auth,INFO,200,170,Request completed successfully
+2026-12-18T20:01:30+00:00,catalog,INFO,200,224,Request completed successfully
+2026-12-18T20:02:00+00:00,payments,INFO,200,194,Request completed successfully
+2026-12-18T20:15:00+00:00,payments,INFO,200,225,Request completed successfully
+2026-12-18T20:15:30+00:00,auth,INFO,200,105,Request completed successfully
+2026-12-18T20:16:00+00:00,catalog,INFO,200,47,Request completed successfully
+2026-12-18T20:16:30+00:00,payments,INFO,200,182,Request completed successfully
+2026-12-18T20:17:00+00:00,auth,INFO,200,225,Request completed successfully
+2026-12-18T20:30:00+00:00,auth,INFO,200,46,Request completed successfully
+2026-12-18T20:30:30+00:00,catalog,INFO,200,46,Request completed successfully
+2026-12-18T20:31:00+00:00,payments,INFO,200,249,Request completed successfully
+2026-12-18T20:31:30+00:00,auth,ERROR,503,1129,Database connection timeout after 3000 ms
+2026-12-18T20:32:00+00:00,catalog,INFO,200,60,Request completed successfully
+2026-12-18T20:45:00+00:00,catalog,INFO,200,44,Request completed successfully
+2026-12-18T20:45:30+00:00,payments,INFO,200,234,Request completed successfully
+2026-12-18T20:46:00+00:00,auth,ERROR,503,547,Database connection timeout after 3000 ms
+2026-12-18T20:46:30+00:00,catalog,INFO,200,186,Request completed successfully
+2026-12-18T20:47:00+00:00,payments,INFO,200,58,Request completed successfully
+2026-12-18T21:00:00+00:00,payments,INFO,200,74,Request completed successfully
+2026-12-18T21:00:30+00:00,auth,INFO,200,179,Request completed successfully
+2026-12-18T21:01:00+00:00,catalog,INFO,200,179,Request completed successfully
+2026-12-18T21:01:30+00:00,payments,INFO,200,161,Request completed successfully
+2026-12-18T21:02:00+00:00,auth,INFO,200,59,Request completed successfully
+2026-12-18T21:15:00+00:00,auth,INFO,200,192,Request completed successfully
+2026-12-18T21:15:30+00:00,catalog,INFO,200,186,Request completed successfully
+2026-12-18T21:16:00+00:00,payments,INFO,200,182,Request completed successfully
+2026-12-18T21:16:30+00:00,auth,INFO,200,237,Request completed successfully
+2026-12-18T21:17:00+00:00,catalog,INFO,200,122,Request completed successfully
+2026-12-18T21:30:00+00:00,catalog,INFO,200,249,Request completed successfully
+2026-12-18T21:30:30+00:00,payments,ERROR,502,1406,Authentication service unavailable
+2026-12-18T21:31:00+00:00,auth,INFO,200,87,Request completed successfully
+2026-12-18T21:31:30+00:00,catalog,INFO,200,208,Request completed successfully
+2026-12-18T21:32:00+00:00,payments,INFO,200,68,Request completed successfully
+2026-12-18T21:45:00+00:00,payments,INFO,200,196,Request completed successfully
+2026-12-18T21:45:30+00:00,auth,INFO,200,44,Request completed successfully
+2026-12-18T21:46:00+00:00,catalog,INFO,200,144,Request completed successfully
+2026-12-18T21:46:30+00:00,payments,INFO,200,57,Request completed successfully
+2026-12-18T21:47:00+00:00,auth,INFO,200,85,Request completed successfully
+2026-12-18T22:00:00+00:00,auth,INFO,200,231,Request completed successfully
+2026-12-18T22:00:30+00:00,catalog,INFO,200,91,Request completed successfully
+2026-12-18T22:01:00+00:00,payments,ERROR,503,1627,Database connection timeout after 3000 ms
+2026-12-18T22:01:30+00:00,auth,INFO,200,174,Request completed successfully
+2026-12-18T22:02:00+00:00,catalog,INFO,200,177,Request completed successfully
+2026-12-18T22:15:00+00:00,catalog,INFO,200,258,Request completed successfully
+2026-12-18T22:15:30+00:00,payments,INFO,200,236,Request completed successfully
+2026-12-18T22:16:00+00:00,auth,INFO,200,137,Request completed successfully
+2026-12-18T22:16:30+00:00,catalog,INFO,200,169,Request completed successfully
+2026-12-18T22:17:00+00:00,payments,INFO,200,153,Request completed successfully
+2026-12-18T22:30:00+00:00,payments,INFO,200,54,Request completed successfully
+2026-12-18T22:30:30+00:00,auth,INFO,200,72,Request completed successfully
+2026-12-18T22:31:00+00:00,catalog,INFO,200,74,Request completed successfully
+2026-12-18T22:31:30+00:00,payments,ERROR,503,1428,Authentication service unavailable
+2026-12-18T22:32:00+00:00,auth,INFO,200,215,Request completed successfully
+2026-12-18T22:45:00+00:00,auth,INFO,200,218,Request completed successfully
+2026-12-18T22:45:30+00:00,catalog,INFO,200,126,Request completed successfully
+2026-12-18T22:46:00+00:00,payments,INFO,200,105,Request completed successfully
+2026-12-18T22:46:30+00:00,auth,INFO,200,91,Request completed successfully
+2026-12-18T22:47:00+00:00,catalog,INFO,200,77,Request completed successfully
+2026-12-18T23:00:00+00:00,catalog,INFO,200,215,Request completed successfully
+2026-12-18T23:00:30+00:00,payments,INFO,200,106,Request completed successfully
+2026-12-18T23:01:00+00:00,auth,ERROR,500,1223,Database connection timeout after 3000 ms
+2026-12-18T23:01:30+00:00,catalog,INFO,200,130,Request completed successfully
+2026-12-18T23:02:00+00:00,payments,INFO,200,145,Request completed successfully
+2026-12-18T23:15:00+00:00,payments,INFO,200,112,Request completed successfully
+2026-12-18T23:15:30+00:00,auth,INFO,200,155,Request completed successfully
+2026-12-18T23:16:00+00:00,catalog,INFO,200,121,Request completed successfully
+2026-12-18T23:16:30+00:00,payments,INFO,200,40,Request completed successfully
+2026-12-18T23:17:00+00:00,auth,INFO,200,223,Request completed successfully
+2026-12-18T23:30:00+00:00,auth,ERROR,502,1387,Payment gateway returned status 502
+2026-12-18T23:30:30+00:00,catalog,INFO,200,124,Request completed successfully
+2026-12-18T23:31:00+00:00,payments,ERROR,500,743,Payment gateway returned status 502
+2026-12-18T23:31:30+00:00,auth,INFO,200,260,Request completed successfully
+2026-12-18T23:32:00+00:00,catalog,INFO,200,157,Request completed successfully
+2026-12-18T23:45:00+00:00,catalog,INFO,200,253,Request completed successfully
+2026-12-18T23:45:30+00:00,payments,INFO,200,250,Request completed successfully
+2026-12-18T23:46:00+00:00,auth,INFO,200,225,Request completed successfully
+2026-12-18T23:46:30+00:00,catalog,INFO,200,171,Request completed successfully
+2026-12-18T23:47:00+00:00,payments,INFO,200,131,Request completed successfully
+2026-12-19T00:00:00+00:00,payments,INFO,200,228,Request completed successfully
+2026-12-19T00:00:30+00:00,auth,INFO,200,234,Request completed successfully
+2026-12-19T00:01:00+00:00,catalog,INFO,200,53,Request completed successfully
+2026-12-19T00:01:30+00:00,payments,INFO,200,194,Request completed successfully
+2026-12-19T00:02:00+00:00,auth,INFO,200,160,Request completed successfully
+2026-12-19T00:15:00+00:00,auth,INFO,200,258,Request completed successfully
+2026-12-19T00:15:30+00:00,catalog,INFO,200,84,Request completed successfully
+2026-12-19T00:16:00+00:00,payments,INFO,200,166,Request completed successfully
+2026-12-19T00:16:30+00:00,auth,INFO,200,184,Request completed successfully
+2026-12-19T00:17:00+00:00,catalog,INFO,200,221,Request completed successfully
+2026-12-19T00:30:00+00:00,catalog,INFO,200,179,Request completed successfully
+2026-12-19T00:30:30+00:00,payments,INFO,200,56,Request completed successfully
+2026-12-19T00:31:00+00:00,auth,ERROR,500,1765,Payment gateway returned status 502
+2026-12-19T00:31:30+00:00,catalog,INFO,200,113,Request completed successfully
+2026-12-19T00:32:00+00:00,payments,INFO,200,95,Request completed successfully
+2026-12-19T00:45:00+00:00,payments,INFO,200,51,Request completed successfully
+2026-12-19T00:45:30+00:00,auth,INFO,200,144,Request completed successfully
+2026-12-19T00:46:00+00:00,catalog,INFO,200,203,Request completed successfully
+2026-12-19T00:46:30+00:00,payments,ERROR,502,1071,Database connection timeout after 3000 ms
+2026-12-19T00:47:00+00:00,auth,ERROR,500,1306,Authentication service unavailable
+2026-12-19T01:00:00+00:00,auth,INFO,200,238,Request completed successfully
+2026-12-19T01:00:30+00:00,catalog,INFO,200,228,Request completed successfully
+2026-12-19T01:01:00+00:00,payments,INFO,200,66,Request completed successfully
+2026-12-19T01:01:30+00:00,auth,INFO,200,86,Request completed successfully
+2026-12-19T01:02:00+00:00,catalog,INFO,200,47,Request completed successfully
+2026-12-19T01:15:00+00:00,catalog,INFO,200,163,Request completed successfully
+2026-12-19T01:15:30+00:00,payments,INFO,200,171,Request completed successfully
+2026-12-19T01:16:00+00:00,auth,INFO,200,53,Request completed successfully
+2026-12-19T01:16:30+00:00,catalog,INFO,200,151,Request completed successfully
+2026-12-19T01:17:00+00:00,payments,INFO,200,59,Request completed successfully
+2026-12-19T01:30:00+00:00,payments,INFO,200,194,Request completed successfully
+2026-12-19T01:30:30+00:00,auth,INFO,200,116,Request completed successfully
+2026-12-19T01:31:00+00:00,catalog,INFO,200,133,Request completed successfully
+2026-12-19T01:31:30+00:00,payments,INFO,200,173,Request completed successfully
+2026-12-19T01:32:00+00:00,auth,INFO,200,143,Request completed successfully
+2026-12-19T01:45:00+00:00,auth,INFO,200,161,Request completed successfully
+2026-12-19T01:45:30+00:00,catalog,INFO,200,145,Request completed successfully
+2026-12-19T01:46:00+00:00,payments,INFO,200,160,Request completed successfully
+2026-12-19T01:46:30+00:00,auth,INFO,200,78,Request completed successfully
+2026-12-19T01:47:00+00:00,catalog,INFO,200,161,Request completed successfully
+2026-12-19T02:00:00+00:00,catalog,INFO,200,117,Request completed successfully
+2026-12-19T02:00:30+00:00,payments,INFO,200,238,Request completed successfully
+2026-12-19T02:01:00+00:00,auth,INFO,200,246,Request completed successfully
+2026-12-19T02:01:30+00:00,catalog,INFO,200,182,Request completed successfully
+2026-12-19T02:02:00+00:00,payments,INFO,200,173,Request completed successfully
+2026-12-19T02:15:00+00:00,payments,INFO,200,244,Request completed successfully
+2026-12-19T02:15:30+00:00,auth,ERROR,503,1149,Database connection timeout after 3000 ms
+2026-12-19T02:16:00+00:00,catalog,INFO,200,137,Request completed successfully
+2026-12-19T02:16:30+00:00,payments,INFO,200,252,Request completed successfully
+2026-12-19T02:17:00+00:00,auth,INFO,200,51,Request completed successfully
+2026-12-19T02:30:00+00:00,auth,INFO,200,238,Request completed successfully
+2026-12-19T02:30:30+00:00,catalog,INFO,200,67,Request completed successfully
+2026-12-19T02:31:00+00:00,payments,INFO,200,65,Request completed successfully
+2026-12-19T02:31:30+00:00,auth,INFO,200,247,Request completed successfully
+2026-12-19T02:32:00+00:00,catalog,INFO,200,99,Request completed successfully
+2026-12-19T02:45:00+00:00,catalog,INFO,200,245,Request completed successfully
+2026-12-19T02:45:30+00:00,payments,INFO,200,238,Request completed successfully
+2026-12-19T02:46:00+00:00,auth,INFO,200,88,Request completed successfully
+2026-12-19T02:46:30+00:00,catalog,INFO,200,113,Request completed successfully
+2026-12-19T02:47:00+00:00,payments,INFO,200,135,Request completed successfully
+2026-12-18T10:02:00+00:00,payments,ERROR,502,1200,Payment gateway timeout for transaction 1042
+2026-12-18T10:02:20+00:00,payments,ERROR,502,1200,Payment gateway timeout for transaction 1042
+2026-12-18T10:02:40+00:00,payments,ERROR,502,1200,Payment gateway timeout for transaction 1042
+2026-12-18T10:03:00+00:00,payments,ERROR,502,1200,Payment gateway timeout for transaction 1042
+2026-12-18T10:03:20+00:00,payments,ERROR,502,1200,Payment gateway timeout for transaction 1042
+2026-12-18T10:17:00+00:00,payments,ERROR,502,1200,Payment gateway timeout for transaction 1042
+2026-12-18T10:17:20+00:00,payments,ERROR,502,1200,Payment gateway timeout for transaction 1042
+2026-12-18T10:17:40+00:00,payments,ERROR,502,1200,Payment gateway timeout for transaction 1042
+2026-12-18T10:18:00+00:00,payments,ERROR,502,1200,Payment gateway timeout for transaction 1042
+2026-12-18T10:18:20+00:00,payments,ERROR,502,1200,Payment gateway timeout for transaction 1042
+2026-12-18T10:32:00+00:00,payments,ERROR,502,1200,Payment gateway timeout for transaction 1042
+2026-12-18T10:32:20+00:00,payments,ERROR,502,1200,Payment gateway timeout for transaction 1042
+2026-12-18T10:32:40+00:00,payments,ERROR,502,1200,Payment gateway timeout for transaction 1042
+2026-12-18T10:33:00+00:00,payments,ERROR,502,1200,Payment gateway timeout for transaction 1042
+2026-12-18T10:33:20+00:00,payments,ERROR,502,1200,Payment gateway timeout for transaction 1042
